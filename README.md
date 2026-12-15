@@ -198,6 +198,9 @@ Analyzed Fiber-seq long-read chromatin accessibility data and performed FIRE ana
 - Penn Genomics and Sequencing Core
 - Cell Line Genetics
 
+**Funding**
+This resource is made possible, in part, due to a gift from Google.org and a grant to S.P. from the Fund for Science and Technology (FFST). The data is generously hosted by AWS Open Data.
+
 ### Contact
 Please direct all requests and inquiries to Dr. Glennis Logsdon (glogsdon@pennmedicine.upenn.edu). 
 
