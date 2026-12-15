@@ -37,7 +37,7 @@ All centromeres except those from chromosomes 5, 10, 17, and 18 are correctly as
 
 ### UCSC Track Hub
 
-- T2T-HAP1v1.0: Hub [link](https://genome.ucsc.edu/cgi-bin/hgTracks?db=hub_7483957_hap1_v1.0&lastVirtModeType=default&lastVirtModeExtraState=&virtModeType=default&virtMode=0&nonVirtPosition=&position=chr8%3A41550000%2D49550000&hgsid=4377978127_adiYI6sk0lqJgUCZKArLk9pDFHQF)
+- T2T-HAP1v1.0: Hub [link](https://genome.ucsc.edu/s/glogsdon1/t2t_hap1_v1.0)
 
 ### LiftOver resources  
 
