@@ -1,5 +1,5 @@
 # T2T-HAP1
-This repository provides the first telomere-to-telomere (T2T) reference genome assembly of the near-haploid human cell line HAP1, together with genome annotations, epigenomic profiles and resources for genome engineering. The assembly and associated datasets are available for download and interactive exploration through the UCSC Genome Browser.
+This repository provides the first near-telomere-to-telomere (T2T) reference genome assembly of the near-haploid human cell line HAP1, together with genome annotations, epigenomic profiles and resources for genome engineering. The assembly and associated datasets are available for download and interactive exploration through the UCSC Genome Browser.
 
 ## HAP1 Cell Line Background
 
@@ -7,7 +7,7 @@ HAP1 is a near-haploid human cell line first described in 2011, derived from the
 
 HAP1 cells have been instrumental in establishing genome-wide maps of gene essentiality and synthetic lethal interactions in human cells [PMID: [26472760](https://pubmed.ncbi.nlm.nih.gov/26472760/)]. More recently, HAP1 cells have become a prominent model for saturation genome editing, enabling the systematic functional characterization of thousands of genetic variants at their endogenous loci and informing the clinical interpretation of variants in disease-associated genes such as BRCA1 and BAP1 [PMIDs: [30209399](https://pubmed.ncbi.nlm.nih.gov/30209399/), [38969833](https://pubmed.ncbi.nlm.nih.gov/38969833/)].
 
-Karyotyping was perfomed and is available [here](validation/HAP1_karyotype.pdf). 
+The full HAP1 karyotype is **23,X,t(9;22)(q34;q11),ins(19;15)(p13.1;q22q25),** see the complete report [here](validation/HAP1_karyotype.pdf). 
 
 ## Genome Assembly
 The telomere-to-telomere (T2T) genome assembly for HAP1 was generated using 29.1× PacBio HiFi and 52.3× ONT sequencing data. We then constructed the assembly using [Hifiasm v0.25.0](https://github.com/chhylp123/hifiasm). Short-read 37x Illumina WGS data from [Jado, J.C. et al. 2024](https://doi.org/10.1038/s41598-024-63943-7) SRA (SRR10990525) was used for quality control. All resources are available on this site.
@@ -18,29 +18,16 @@ The telomere-to-telomere (T2T) genome assembly for HAP1 was generated using 29.1
 | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | :------: | 
 | HAP1 | 1.0 | 3.08 Gb | 290 | 158.64 | 52.6961 | 99.999993% | 98.88% | 12 | 19 |
 
-| **Sample ID** | HAP1 | 
-| :------ | :------: |
-| **Version** | 1.0 |
-| **Genome Size (Gbp)** | 3.08 Gb |
-| **# of contigs** | 290 |
-| **Contig N50 (Mbp)** | 158.64 |
-| **QV (Merqury)** | 52.6961 |
-| **NucFlag % accurate (HiFi)** | 99.999993% |
-| **HMM-Flagger % accurate (ONT)** | 98.88% |
-| **# of T2T contigs** | 12 |
-| **# of complete and correct centromeres** | 19 |
-
-
 
 All centromeres except those from chromosomes 5, 10, 17, and 18 are correctly assembled.
 
-<figure>
+<p align="center">
     <img src="QC/ideogram.hap1_v1.0.png" width="100%">
     <br>
-    <figcaption>
-    Ideogram depicting the alignment of HAP1 genome assembly to the CHM13v2.0 genome. 
-    </figcaption>
-</figure>
+    <em>
+    Ideogram depicting the alignment of HAP1 genome assembly to the CHM13v2.0 genome, where changes in color indicate a switch in the contig mapping to the chromosome. 
+    </em>
+</p>
 
 ## Resources
 
@@ -50,49 +37,49 @@ All centromeres except those from chromosomes 5, 10, 17, and 18 are correctly as
 
 ### UCSC Track Hub
 
-- T2T-HAP1v1.0: Hub [link](https://genome.ucsc.edu/cgi-bin/hgTracks?db=hub_7483957_hap1_v1.0&lastVirtModeType=default&lastVirtModeExtraState=&virtModeType=default&virtMode=0&nonVirtPosition=&position=chr8%3A41550000%2D49550000&hgsid=4351790055_i5vw0n5SbvMuILlRM80aIG7565NK)
+- T2T-HAP1v1.0: Hub [link](https://genome.ucsc.edu/cgi-bin/hgTracks?db=hub_7483957_hap1_v1.0&lastVirtModeType=default&lastVirtModeExtraState=&virtModeType=default&virtMode=0&nonVirtPosition=&position=chr8%3A41550000%2D49550000&hgsid=4377978127_adiYI6sk0lqJgUCZKArLk9pDFHQF)
 
 ### LiftOver resources  
 
 **HAP1 to CHM13v2.0**
-- T2T-CHM13v2.0 -> HAP1v1.0 [chain](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/CHM13_to_HAP1_modified.chain)
-- T2T-CHM13v2.0 <- HAP1v1.0 [chain](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/HAP1_to_CHM13_modified.chain) 
-- Alingment [paf](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/CHM13_to_HAP1.paf)
+- T2T-CHM13v2.0 -> HAP1v1.0 [chain](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/liftOver/CHM13_to_HAP1_modified.chain)
+- T2T-CHM13v2.0 <- HAP1v1.0 [chain](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/liftOver/HAP1_to_CHM13_modified.chain) 
+- Alignment [paf](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/liftOver/CHM13_HAP1.paf)
 
 **HAP1 to hg38**
-- GRChg38 -> HAP1v1.0 [chain]()
-- GRChg38 <- HAP1v1.0 [chain]() 
-- Alingment [paf]()
-
+- GRCh38 -> HAP1v1.0 [chain](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/liftOver/hg38_to_HAP1.chain)
+- GRCh38 <- HAP1v1.0 [chain](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/liftOver/HAP1_to_hg38.chain) 
+- Alignment [paf](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/liftOver/hg38_HAP1.paf)
 
 ### Non-syntenic Regions
 - Unique sequences relative to: [hg38](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/HAP1_unique_to_hg38.bb) and [CHM13v2.0](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/HAP1_unique_to_CHM13v2.0.bb)
 
 ### Repeat Annotation
 - [Cytoband](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/hap1v1.0_cytoBand.bb)
-- Repeatmasker v4.1.5 annotations: [bed](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/hap1_v1.0_bigRmsk.bb) and raw [out]()
-- [Segmental Duplications (SDs)](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/hap1v1.0.biser.filtered.bed) using BISER
+- RepeatMasker v4.1.5 annotations: [bed](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/hap1_v1.0_bigRmsk.bb) and raw [out](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/repeat_annotations/hap1_v1.0.RepeatMasker.v4.1.5.fa.out)
 
 ### Centromere Annotation
 - [Centromeric coordinates](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/cenmap_complete_cens.bed)
 - [CenSat](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/hap1_v1.0.cenSat.bed): comprehensive centromere/satellite repeat annotations
 - [Alpha-satellite HOR annotations](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/cenmap_stv_colored.bb)
 - [Centromere Dip Regions (CDRs)](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/cenmap_cdr.bb)
-- [CenMAP Plots](cenMAP)
+- [CenMAP Plots](CenMAP)
+
+### Segmental Duplications (SDs)
+- [SDs](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/hap1v1.0.biser.filtered.bed) called with BISER and filtered for length >1 kb, >=90% gap compressed identity, <=70% satellite sequence, and <=10% simple repeats. 
 
 ### Gene Annotation
 - CAT/LiftOff Annotations (GENCODEv35 + RefSeq 110 from CHM13 CAT/Liftoff v5.3): [gff](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/hap1_v1.0_RefSeq_Liftoff_v5.3.gff_polished) and [genePred](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/liftoff_genes.bb)
 
 ### Epigenomic Annotations
 - CpG DNA Methylation (5mC): [bigWig](https://storage.googleapis.com/ucsc_assembly_hub/hap1_hub/hap1_v1.0/tracks/hap1_v1.0_cpg_methylation.bw)
-- Fiber-seq chromatin accessibility and FIRE peak calls
+- Fiber-seq [chromatin accessibility](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/index_2.html?prefix=assembly_hub_tracks/hap1_v1.0/tracks/fiber_seq/bw) and [FIRE peak calls](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/index_2.html?prefix=assembly_hub_tracks/hap1_v1.0/tracks/fiber_seq/bb)
 
 - Chromatin profiles derived from publicly available HAP1 epigenomic datasets realigned to the T2T-HAP1 reference genomeSignal tracks (bigWig)
-- Peak calls (BED/bigBed)
-- Genome-wide chromatin state annotations generated using ChromHMM
-    - [15-state model (7 epigenomic features)](chromHMM/core15)
-    - [20-state model (14 epigenomic features)](chromHMM/comprehensive20)
-    - [Chromatin state descriptions and interpretation](chromHMM/STATE_ANNOTATIONS.md)
+- Peak calls ([BED/bigBed](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/index_2.html?prefix=assembly_hub_tracks/hap1_v1.0/tracks/peaks))
+- Genome-wide chromatin state annotations generated using ChromHMM ([BEDs](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/index_2.html?prefix=assembly_hub_tracks/hap1_v1.0/tracks/chromHMM))
+    - 15-state model [(7 epigenomic features)](chromHMM/core15)
+    - 20-state model [(14 epigenomic features)](chromHMM/comprehensive20)
 
 
 <p align="center">
@@ -104,8 +91,8 @@ All centromeres except those from chromosomes 5, 10, 17, and 18 are correctly as
 </p>
 
 ### CRISPR guides
-- [brunello](guide_libraries/brunello.hap1.tsv)
-- [jacquere](guide_libraries/jacquere.hap1.tsv)
+- [Brunello](guide_libraries/brunello.hap1.tsv)
+- [Jacquere](guide_libraries/jacquere.hap1.tsv)
 - [Annotation methodology and filtering criteria](guide_libraries)
 
 <p align="center">
@@ -116,26 +103,28 @@ All centromeres except those from chromosomes 5, 10, 17, and 18 are correctly as
     </em>
 </p>
 
+### Publicly Avaialble Data
+We have compiled a [list of publicly available HAP1 sequencing datasets](PUBLIC_DATASETS.md) for future use with the HAP1v1.0 genome assembly. 
 
 ## Sequencing Data 
 
 ### PacBio HiFi Fiber-seq Data
-90Gb (29X) PacBio HiFi data with an N50 of 19.83 kb was generated at the University of Pennsylvania's Genomics and Sequencing Core. Prepared using [Fiber-Seq](https://doi.org/10.1126/science.aaz1646) protocol to provide additional m6A tags at regions of open chromatin. 
+90 Gb (29x) PacBio HiFi data with an N50 of 19.83 kb was generated at the University of Pennsylvania's Genomics and Sequencing Core. Prepared using [Fiber-Seq](https://doi.org/10.1126/science.aaz1646) protocol to provide additional m6A tags at regions of open chromatin. 
 
 **Raw HiFi Reads:**
-See below for AWS CLI downlaod instructions
+See below for AWS CLI download instructions
 
-- ubam: https://s3-us-west-2.amazonaws.com/t2t-genome-assemblies/genomes/hap1/v1.0/assembly_hub_tracks/raw_sequencing/pacbio_hifi/ubam
-- fastq: https://s3-us-west-2.amazonaws.com/t2t-genome-assemblies/genomes/hap1/v1.0/assembly_hub_tracks/raw_sequencing/pacbio_hifi/fastq
+- [ubam](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/index_2.html?prefix=raw_sequencing/pacbio_hifi/ubam)
+- [fastq](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/index_2.html?prefix=raw_sequencing/pacbio_hifi/fastq)
 
 ### Oxford Nanopore Ultra-long Read Data
-161Gb (52x) ONT ultra-long read data with an N50 of 103.92 kb was generated by the Logsdon lab using ONT's ULK-114 sequencing kit and finding nemo HMW DNA extraction protocol. Basecalling (with methylation information) was performed using ONT's [dorado](https://github.com/nanoporetech/dorado). 
+161 Gb (52x) ONT ultra-long read data with an N50 of 103.92 kb was generated by the Logsdon lab using ONT's ULK-114 sequencing kit and finding nemo HMW DNA extraction protocol. Basecalling (with methylation information) was performed using ONT's [dorado](https://github.com/nanoporetech/dorado). 
 
 **Raw ONT Reads:**
 See below for AWS CLI download instructions.
 
-- ubam: https://s3-us-west-2.amazonaws.com/t2t-genome-assemblies/genomes/hap1/v1.0/assembly_hub_tracks/raw_sequencing/ont/ubam
-- fastq: https://s3-us-west-2.amazonaws.com/t2t-genome-assemblies/genomes/hap1/v1.0/assembly_hub_tracks/raw_sequencing/ont/fastq
+- [ubam](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/index_2.html?prefix=raw_sequencing/ont/ubam) 
+- [fastq](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/index_2.html?prefix=raw_sequencing/ont/fastq) 
 
 ### Illumina WGS 
 Illumina short-read whole genome sequencing was obtained from publicly available sequencing information from the following paper:
@@ -146,10 +135,10 @@ Jado, J.C., Dow, M., Carolino, K. et al. In vitro evolution and whole genome ana
 **Raw Paired-end Reads:**
 - SRA: [SRR10990525](https://trace.ncbi.nlm.nih.gov/Traces?run=SRR10990525)
 
-### Notes on Downloading Raw Data
-Files are generously hosted by Amazon Web Services under s3://t2t-genome-assemblies/genomes/hap1/v1.0 through their Open Data Sponsorship Program.
+## Notes on Downloading Raw Data
+All data files are generously hosted by Amazon Web Services' Open Data Sponsorship Program. They can be found under ```s3://t2t-genome-assemblies/genomes/hap1/v1.0``` or through this [web interface](https://t2t-genome-assemblies.s3.us-west-2.amazonaws.com/genomes/hap1/v1.0/index_2.html). 
 
-You can download the data by using the Amazon Web Services [command-line interface](https://s3-us-west-2.amazonaws.com/human-pangenomics/index.html?prefix=T2T/CHM13). 
+You can download the data by using the Amazon Web Services [command-line interface](https://aws.amazon.com/cli/). 
 
 The s3 command can be used to get information on the dataset:
 
@@ -163,16 +152,16 @@ The entire dataset can be downloaded using the following command:
 aws s3 --no-sign-request sync s3://t2t-genome-assemblies/genomes/hap1/v1.0 .
 ```
 
-To download a individual folder, example here is ONT data as unaligned bam files:
+To download an individual folder, follow this example for the ONT data as unaligned bam files:
 
 ```
-aws s3 --no-sign-request s3://t2t-genome-assemblies/genomes/hap1/v1.0/assembly_hub_tracks/raw_sequencing/ont/ubam . --recursive
+aws s3 --no-sign-request s3://t2t-genome-assemblies/genomes/hap1/v1.0/raw_sequencing/ont/ubam . --recursive
 ```
 
-To download an individual file, example here is PacBio sequencing data (used for assembly generation, also FIBER-seq treated):
+To download an individual file, follw this example for PacBio sequencing data as unaligned bam files (used for assembly generation):
 
 ```
-aws s3 --no-sign-request s3://t2t-genome-assemblies/genomes/hap1/v1.0/assembly_hub_tracks/raw_sequencing/pacbio_hifi/m84188_260819_214057_s3.hifi_reads.bam .
+aws s3 --no-sign-request s3://t2t-genome-assemblies/genomes/hap1/v1.0/raw_sequencing/pacbio_hifi/m84188_260819_214057_s3.hifi_reads.bam .
 ```
 
 ## Contributors 
@@ -192,7 +181,7 @@ Contributed cells, cell line validation, and conceptual oversight.
 - Sudarshan Pinglay, PhD
 
 **Koeppel Lab (EMBL Heidelberg)**
-Contributed conceptual oversight, as well as epigenetic and CRISR guide RNA annotations.
+Contributed conceptual oversight, as well as epigenetic and CRISPR guide RNA annotations.
 
 - Jonas Koeppel, PhD
 
@@ -211,6 +200,9 @@ Analyzed Fiber-seq long-read chromatin accessibility data and performed FIRE ana
 **Other**
 - Penn Genomics and Sequencing Core
 - Cell Line Genetics
+
+### Contact
+Please direct all requests and inquiries to Dr. Glennis Logsdon (glogsdon@pennmedicine.upenn.edu). 
 
 ## Version History
 
